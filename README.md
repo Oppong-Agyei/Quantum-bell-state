@@ -1,0 +1,2 @@
+A minimal Python simulation of a Bell state demonstrating quantum entanglement using linear algebra and numpy.
+The project demonstrates how a Bell state is created and measured without using any quantum computing framework.
